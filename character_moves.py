@@ -6,5 +6,8 @@ open_canvas()
 # fill here
 character = load_image('character.png')
 grass = load_image('grass.png')
+x = 30
+y = 90
+
 
 close_canvas()
