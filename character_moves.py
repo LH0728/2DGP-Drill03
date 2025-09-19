@@ -9,8 +9,8 @@ grass = load_image('grass.png')
 x = 30
 y = 90
 circle = False
-triangle = True
-rectangle = False
+triangle = False
+rectangle = True
 
 move_to_top = True
 move_to_bottom = False
@@ -58,6 +58,7 @@ while 1:
         y -= 2
         circle = True
     if x == 400 and y == 90 and circle == True:
+        rectangle = False
         circle = False
         for i in range(360, 0,-1):
             clear_canvas_now()
