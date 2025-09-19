@@ -10,6 +10,12 @@ x = 30
 y = 90
 circle = False
 triangle = True
+rectangle = False
+
+move_to_top = True
+move_to_bottom = False
+move_to_start = False
+
 while 1:
 
     clear_canvas_now()
@@ -17,21 +23,23 @@ while 1:
     grass.draw_now(400, 30)
 
     if triangle == True:
-        # 삼각형 이동 로직
-        if x < 400 and y < 500:
+        if move_to_top:
             x += 2
             y += 2
+            if x >= 400:
+                x, y = 400, 460
+                move_to_top = False
+                move_to_right = True
 
 
 
-
-    if x <= 770 and y == 90:
+    if x <= 770 and y == 90 and rectangle == True:
         x += 2
-    if x == 770 and y <= 550:
+    if x == 770 and y <= 550 and rectangle == True:
         y += 2
-    if x >= 30 and y == 550:
+    if x >= 30 and y == 550 and rectangle == True:
         x -= 2
-    if x == 30 and y >= 90:
+    if x == 30 and y >= 90 and rectangle == True:
         y -= 2
         circle = True
     if x == 400 and y == 90 and circle == True:
