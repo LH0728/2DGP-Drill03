@@ -26,7 +26,7 @@ while 1:
         circle = True
     if x == 400 and y == 90 and circle == True:
         circle = False
-        for i in range(0, 360):
+        for i in range(360, 0,-1):
             clear_canvas_now()
             grass.draw_now(400, 30)
             x = 400 + 200 * cos(radians(i))
