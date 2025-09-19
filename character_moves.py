@@ -37,6 +37,14 @@ while 1:
                 x, y = 770, 90
                 move_to_right = False
                 move_to_start = True
+        elif move_to_start:
+            x -= 2
+            if x <= 30:
+                x = 30
+                move_to_start = False
+                triangle = False
+                rectangle = True
+                move_to_top = True
 
 
 
