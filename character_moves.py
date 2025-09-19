@@ -30,6 +30,13 @@ while 1:
                 x, y = 400, 460
                 move_to_top = False
                 move_to_right = True
+        elif move_to_right:
+            x += 2
+            y -= 2
+            if x >= 770:
+                x, y = 770, 90
+                move_to_right = False
+                move_to_start = True
 
 
 
